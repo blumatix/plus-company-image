@@ -1,0 +1,1 @@
+# plus-company-image
