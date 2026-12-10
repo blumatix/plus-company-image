@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="375" viewBox="0 0 1120 375" role="img" aria-labelledby="map-title map-desc" font-family="Montserrat, Segoe UI, Arial, sans-serif">
+<title id="map-title">Wie die Blumatix-Systeme zusammenspielen</title><desc id="map-desc">bluStack ruft bluDELTA zur Extraktion auf und schickt die Rechnungsdaten an Smart Booking Flow (SBF). Dort entsteht der Vorschlag für das Sachkonto. Über die Public API erhält meist das ERP-System des Kunden den Vorschlag. Die interne Agentenplattform übersetzt Feedback zum Produkt in Coding-Tasks. Die Software Factory soll diese bearbeiten und Änderungen im Benchmark nachweisen.</desc>
+<text x="1" y="24" font-size="24" fill="#0753a1" font-weight="650">Eine Rechnung verarbeiten</text>
+<rect x="1" y="43" width="182" height="124" rx="7" fill="#ffffff" stroke="#c3d6e8" stroke-width="1.5"/>
+<text x="15" y="77" font-size="22" fill="#102549" font-weight="650">Rechnung</text>
+<text x="15" y="105" font-size="19" fill="#142e51" font-weight="400">2 × Monitor</text>
+<text x="15" y="128" font-size="19" fill="#142e51" font-weight="400">27 Zoll</text>
+<path d="M188 107H215m-7 -6 7 6-7 6" fill="none" stroke="#0753a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="221" y="43" width="322" height="124" rx="7" fill="#eff5fb" stroke="#c3d6e8" stroke-width="1.5"/>
+<text x="235" y="77" font-size="22" fill="#102549" font-weight="650">bluStack</text>
+<text x="235" y="105" font-size="19" fill="#142e51" font-weight="400">ruft bluDELTA auf</text>
+<rect x="235" y="119" width="294" height="34" rx="7" fill="#ffffff" stroke="#c3d6e8" stroke-width="1.5"/>
+<text x="246" y="142" font-size="19" fill="#0753a1" font-weight="650">bluDELTA liest den Beleg aus</text>
+<path d="M548 107H575m-7 -6 7 6-7 6" fill="none" stroke="#0753a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="581" y="43" width="220" height="124" rx="7" fill="#eaf3ff" stroke="#1469aa" stroke-width="2.5"/>
+<text x="595" y="70" font-size="17" fill="#0753a1" font-weight="650">Smart Booking Flow</text>
+<text x="595" y="99" font-size="25" fill="#102549" font-weight="650">SBF</text>
+<text x="595" y="127" font-size="19" fill="#142e51">schlägt das Konto für</text>
+<text x="595" y="150" font-size="19" fill="#142e51">die Monitorzeile vor</text>
+<path d="M806 107H833m-7 -6 7 6-7 6" fill="none" stroke="#0753a1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="839" y="43" width="280" height="124" rx="7" fill="#ffffff" stroke="#c3d6e8" stroke-width="1.5"/>
+<text x="853" y="77" font-size="22" fill="#102549" font-weight="650">Public API</text>
+<text x="853" y="105" font-size="19" fill="#142e51" font-weight="400">liefert den Vorschlag</text>
+<text x="853" y="128" font-size="19" fill="#142e51" font-weight="400">meist an das ERP-System</text>
+<text x="853" y="151" font-size="19" fill="#142e51" font-weight="400">des Kunden</text>
+<text x="1" y="223" font-size="24" fill="#006d72" font-weight="650">Wie aus Feedback ein Entwicklungsauftrag wird</text>
+<rect x="1" y="244" width="182" height="126" rx="7" fill="#ffffff" stroke="#b8d7d4" stroke-width="1.5"/>
+<text x="15" y="278" font-size="22" fill="#102549" font-weight="650">Feedback</text>
+<text x="15" y="306" font-size="18" fill="#142e51" font-weight="400">„Personenkonten</text>
+<text x="15" y="329" font-size="18" fill="#142e51" font-weight="400">mit extrahieren.“</text>
+<path d="M188 308H215m-7 -6 7 6-7 6" fill="none" stroke="#006d72" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="221" y="244" width="322" height="126" rx="7" fill="#eef7f6" stroke="#b8d7d4" stroke-width="1.5"/>
+<text x="235" y="278" font-size="22" fill="#102549" font-weight="650">Interne Agentenplattform</text>
+<text x="235" y="306" font-size="18" fill="#142e51" font-weight="400">macht daraus einen Coding-Task</text>
+<text x="235" y="329" font-size="18" fill="#142e51" font-weight="400">mit prüfbarer Erwartung</text>
+<path d="M548 308H575m-7 -6 7 6-7 6" fill="none" stroke="#006d72" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="581" y="244" width="220" height="126" rx="7" fill="#eef7f6" stroke="#b8d7d4" stroke-width="1.5"/>
+<text x="595" y="278" font-size="22" fill="#102549" font-weight="650">Software Factory</text>
+<text x="595" y="306" font-size="18" fill="#006d72" font-weight="400">in Entwicklung</text>
+<text x="595" y="329" font-size="18" fill="#142e51" font-weight="400">bearbeitet den Task</text>
+<path d="M806 308H833m-7 -6 7 6-7 6" fill="none" stroke="#006d72" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="839" y="244" width="280" height="126" rx="7" fill="#ffffff" stroke="#b8d7d4" stroke-width="1.5"/>
+<text x="853" y="278" font-size="22" fill="#102549" font-weight="650">Benchmark</text>
+<text x="853" y="306" font-size="18" fill="#142e51" font-weight="400">vergleicht den geänderten</text>
+<text x="853" y="329" font-size="18" fill="#142e51" font-weight="400">Code mit dem bisherigen</text>
+<text x="853" y="352" font-size="18" fill="#142e51" font-weight="400">Stand an denselben Fällen</text>
+</svg>
